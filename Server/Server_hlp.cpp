@@ -72,7 +72,11 @@ Client *Server::getClient(std::string name)
 	while (it != _clients.end())
 	{
 		if (strToLower(it->second->get(Name_Nick)) == name)
+		{
+			if (!it->second->isRegistred())
+				break;
 			return it->second;
+		}
 		it++;
 	}
 	return NULL;

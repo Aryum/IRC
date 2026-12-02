@@ -16,7 +16,7 @@ int main(int argc, char** argv)
     if (errno || *argv[1] == '\0' || *end != '\0'
         || port < 1 || port > 65535)
     {
-        std::cerr << "Error: invalid port" << std::endl;;
+        std::cerr << "Error: invalid port" << std::endl;
         return 1;
     }
 
